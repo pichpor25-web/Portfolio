@@ -9,7 +9,6 @@ const App = () => {
     <Router>
       <div className="absolute inset-0 bg-black/30">
       <FloatingIcons/>
-       
         <Nav />
         <Home />
       </div>

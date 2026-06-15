@@ -35,37 +35,39 @@ const cardVariants = {
 // Experience Data
 const experiences = [
   {
-    title: "Frontend Developer Intern",
-    period: "2019 - 2024",
+    title: "Project in school",
+    period: "2024 - Present",
     description: [
-      "Passionate frontend developer with experience building modern, responsive web applications",
-      "Strong focus on clean UI, reusable components, and mobile-first design",
-      "Experienced in converting UI/UX designs into functional React components",
+      "Built a lot of projects in school.",
+      "Built management systems such as student and employee management applications",
+      "Developed a library management system with book borrowing and return tracking",
+      "Created a hospital appointment booking system with doctor and patient records",
+      "Built a hotel booking system with room reservation and billing features",
     ],
-    tech: "Math, Khmer, Physic, Chemistry, English",
+    tech: "C, C++, Python",
     icon: <FaLaptopCode className="text-[#00ffff] text-2xl lg:text-3xl mb-4" />,
   },
   {
-    title: "Freelance Frontend Developer",
-    period: "2024 – 2025",
+    title: "Internship / Frontend Developer",
+    period: "April 2026 - Present",
     description: [
-      "Developed modern websites for small clients and personal brands",
-      "Converted UI designs into responsive React components",
-      "Collaborated with clients to improve design and functionality",
+      "Built a full-featured restaurant website at Etec School.",
+      "Implemented responsive layouts and interactive UI components using Vue and Tailwind CSS",
+      "Integrated REST API for menu data, search/filter functionality, and order management",
+      "Collaborated with backend developers to build and connect the UI with backend services",
     ],
-    tech: "React, Tailwind CSS, HTML, CSS, JavaScript",
+    tech: "Vue, Tailwind CSS, HTML, CSS, JavaScript",
     icon: <FaReact className="text-[#00ffff] text-2xl lg:text-3xl mb-4" />,
   },
   {
     title: "Personal Projects / Frontend Developer",
     period: "2025 – Present",
     description: [
-      "Designed and developed responsive web applications using React and Tailwind CSS",
-      "Built reusable components and clean UI layouts",
-      "Implemented animations with Framer Motion for better user experience",
-      "Focused on performance, accessibility, and mobile-first design",
+      "Designed and developed a responsive e-commerce website using React and Tailwind CSS",
+      "Built reusable components and clean UI layouts.",
+      "Built a personal portfolio website to showcase projects and skills",
     ],
-    tech: "React, Tailwind CSS, JavaScript, Framer Motion",
+    tech: "React, Tailwind CSS, JavaScript",
     icon: <FaRocket className="text-[#00ffff] text-2xl lg:text-3xl mb-4" />,
   },
 ];
@@ -288,8 +290,8 @@ const Home = () => {
   // Download CV function
   const downloadCV = () => {
     const link = document.createElement("a");
-    link.href = "/cv/Pechpor_Resume.pdf";
-    link.download = "Pechpor_Resume.pdf";
+    link.href = "public/cv/Pech-Por-CV-resume.pdf";
+    link.download = "Pech-Por-CV-resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -436,7 +438,7 @@ const Home = () => {
       <section className="w-full py-12 sm:py-16">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-center text-white">
-            My Work <span className="text-red-500">Skills</span>
+            My <span className="text-red-500">Skills</span>
           </h1>
 
           <p className="mt-3 sm:mt-4 text-center text-gray-300 text-sm sm:text-base md:text-lg lg:text-xl max-w-3xl mx-auto">
@@ -508,8 +510,8 @@ const Home = () => {
             viewport={{ once: true }}
             className="text-gray-400 text-center mt-2 sm:mt-3 md:mt-4 text-sm sm:text-base md:text-lg max-w-2xl mx-auto"
           >
-            My education, freelance work, and projects that shaped my journey as
-            a frontend developer.
+            My experience and projects that shaped my journey as a frontend
+            developer.
           </motion.p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 md:gap-10 mt-10 sm:mt-16 md:mt-20">
@@ -624,7 +626,10 @@ const Home = () => {
                     English School International Standard school.
                   </p>
                   <p className="text-gray-400 text-xs sm:text-sm">
-                    Grade 10 - Present
+                    English level: Advanced
+                  </p>
+                  <p className="text-gray-400 text-xs sm:text-sm">
+                    Chinese level: Basic
                   </p>
                   <p className="text-gray-300 mt-1 sm:mt-2 text-xs sm:text-sm">
                     Ongoing English language education
@@ -676,7 +681,7 @@ const Home = () => {
                 <div className="flex flex-wrap gap-1.5 sm:gap-2">
                   {[
                     "Khmer (Native)",
-                    "English (Intermediate)",
+                    "English (Advanced)",
                     "Chinese (Basic)",
                   ].map((lang, idx) => (
                     <span
