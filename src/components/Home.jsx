@@ -286,11 +286,9 @@ const Home = () => {
     const timer = setTimeout(handleTyping, isDeleting ? 80 : 120);
     return () => clearTimeout(timer);
   }, [typedText, isDeleting, loopNum]);
-
-  // Download CV function
   const downloadCV = () => {
     const link = document.createElement("a");
-    link.href = "public/cv/Pech-Por-CV-resume.pdf";
+    link.href = "/Portfolio/cv/Pech-Por-CV-resume.pdf";
     link.download = "Pech-Por-CV-resume.pdf";
     document.body.appendChild(link);
     link.click();
