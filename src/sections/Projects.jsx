@@ -9,7 +9,7 @@ export default function Projects() {
           Selected work
         </p>
         <h2 className="font-display text-2xl font-semibold text-slate-50 mb-10">
-          Five projects, five different problems.
+          My projects
         </h2>
         <div className="grid sm:grid-cols-2 gap-6">
           {projects.map((p) => (

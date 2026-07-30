@@ -1,6 +1,7 @@
-import { ShoppingBag, UtensilsCrossed, BedDouble, Soup } from "lucide-react";
+import { ShoppingBag, UtensilsCrossed, Smartphone } from "lucide-react";
 import shopComputer from "../assets/shopComputer.png";
 import food from "../assets/food.png";
+import shopPhone from "../assets/phoneShop.png";
 
 export const projects = [
   {
@@ -20,20 +21,45 @@ export const projects = [
     tagline: "Restaurant point-of-sale system",
     detail:
       "Group project covering table management, product listing, and order history, plus a companion admin dashboard for the kitchen side.",
-    tech: ["Vue.js", "Tailwind", "Render"],
+    tech: ["Vue.js", "Tailwind", "Laravel", "PostgreSQL"],
     icon: UtensilsCrossed,
     live: "https://mpos-seven.vercel.app",
+    github: "",
+  },
+  {
+    name: "Phone Shop",
+    image: shopPhone,
+    tagline: "E-commerce storefront for smartphones",
+    detail:
+      "Customer-facing storefront for browsing and buying smartphones, built with a responsive product grid and clean checkout flow.",
+    tech: ["React", "Tailwind", "Laravel", "PostgreSQL"],
+    icon: Smartphone,
+    live: "https://computer-shop-1iun.vercel.app",
     github: "",
   },
 ];
 
 export const timeline = [
   {
-    period: "Apr 2026 — Present",
+    period: "2025 — Present",
+    title: "Personal Projects",
+    org: "Independent",
+    detail:
+      "Built a responsive, component-driven UI with React and Tailwind CSS, including dynamic cart and checkout state management using React, Vue.js, and Tailwind CSS. Designed RESTful APIs in Laravel and structured an optimized PostgreSQL/MySQL database.",
+  },
+  {
+    period: "Apr 2026 — July 2026",
     title: "Frontend Developer, Intern",
     org: "Etec Center",
     detail:
       "Building responsive web applications with React, Vue.js, and Tailwind CSS. Collaborating with backend developers to wire up UI to live services, with a focus on clean layouts, reusable components, and mobile-first design.",
+  },
+  {
+    period: "2024 — Present",
+    title: "School Projects",
+    org: "Etec Center / The Royal University of Phnom Penh",
+    detail:
+      "Built a full-stack project at Etec Center using React, Vue.js, Laravel, MySQL, and PostgreSQL. Built management systems (student, employee, library, hospital, hotel) using C, C++, and Python.",
   },
   {
     period: "2024 — Present",
@@ -44,21 +70,26 @@ export const timeline = [
   },
   {
     period: "Apr 2022 — Jan 2023",
-    title: "Computer Office Certificate",
+    title: "Computer Office",
     org: "Samdech Hun Sen Phnom Penh Thmey High School × Young Life Cambodia",
     detail:
-      "10-month course covering MS Word, Excel, PowerPoint, Internet & Email. Certified after a final exam.",
+      "10-month course covering MS Word, Excel, PowerPoint, Internet & Email.",
   },
   {
     period: "2019 — 2024",
     title: "High School Diploma",
-    org: "Samdech Hun Sen Phnom Penh Thmey High School",
+    org: "Samdech Hun Sen Phnom Penh Thmey High School. Graduated with grade of C.",
     detail: "",
   },
 ];
-
 export const stack = {
-  "frontend/": ["Tailwind CSS", "React", "Vue.js", "React Router", "Vue Router"],
+  "frontend/": [
+    "Tailwind CSS",
+    "React",
+    "Vue.js",
+    "React Router",
+    "Vue Router",
+  ],
   "backend/": ["Laravel", "PHP", "PostgreSQL", "MySQL"],
   "tools/": ["Axios", "Git", "jQuery", "Bootstrap"],
 };

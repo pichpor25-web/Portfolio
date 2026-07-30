@@ -1,26 +1,40 @@
 import { Code } from "lucide-react";
-import shopComputer from "../assets/shopComputer.png";
-import food from "../assets/food.png";
+import frontend from "../assets/frontend.jpg";
+import backend from "../assets/backend.jpg";
+import iternfrontend from "../assets/iternfrontend.jpg";
 
 export const certificates = [
   {
-    name: "Certificate 1",
-    issuer: "Issuer 1",
-    date: "2022-01-01",
-    detail: "This is a certificate.",
-    tech: ["Tech 1", "Tech 2"],
+    name: "Frontend Development Training",
+    issuer: "ETEC Center (Engineering of Technology and Electronic Center)",
+    date: "2026-01-15",
+    detail:
+      "Completed all requirements for the Computer Training Courses covering HTML, CSS, Bootstrap, JavaScript, ReactJS, and a hands-on project course.",
+    tech: ["HTML", "CSS", "Bootstrap", "JavaScript", "ReactJS"],
     icon: Code,
-    link: "https://example.com",
-    image: shopComputer,
+    link: "#",
+    image: frontend,
   },
   {
-    name: "Certificate 2",
-    issuer: "Issuer 2",
-    date: "2022-02-01",
-    detail: "This is another certificate.",
-    tech: ["Tech 3", "Tech 4"],
+    name: "Backend Development Training",
+    issuer: "ETEC Center (Engineering of Technology and Electronic Center)",
+    date: "2026-06-15",
+    detail:
+      "Completed all requirements for the I.T Training Courses covering Basic/Advanced PHP, OOP, MySQL, Laravel, and a hands-on project course.",
+    tech: ["PHP", "OOP", "MySQL", "Laravel"],
     icon: Code,
-    link: "https://example.com",
-    image: food,
+    link: "#",
+    image: backend,
+  },
+  {
+    name: "Frontend Development Internship",
+    issuer: "KRU IT Solution",
+    date: "2026-07-15",
+    detail:
+      "Successfully completed an internship in Frontend Development at KRU IT Solution, demonstrating dedication, teamwork, and commitment to professional growth.",
+    tech: ["Frontend Development"],
+    icon: Code,
+    link: "#",
+    image: iternfrontend,
   },
 ];
