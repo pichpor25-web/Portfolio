@@ -109,9 +109,9 @@ export default function Hero() {
             className="mt-12 grid grid-cols-3 gap-6 border-t border-slate-800 pt-8"
           >
             {[
-              { label: "Projects", value: "5+" },
+              // { label: "Projects", value: "5+" },
               { label: "Experience", value: "1+ Year" },
-              { label: "Clients", value: "3+" },
+              // { label: "Clients", value: "3+" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <p className="text-2xl font-bold text-amber-400">{stat.value}</p>
