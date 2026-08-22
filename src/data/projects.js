@@ -2,6 +2,7 @@ import { ShoppingBag, UtensilsCrossed, Smartphone } from "lucide-react";
 import shopComputer from "../assets/shopComputer.png";
 import food from "../assets/food.png";
 import shopPhone from "../assets/phoneShop.png";
+import hotelBooking from "../assets/hotelbooking.png";
 
 export const projects = [
   {
@@ -37,6 +38,17 @@ export const projects = [
     live: "https://computer-shop-1iun.vercel.app",
     github: "",
   },
+  {
+    name: "Hotel Booking",
+    image: hotelBooking, // update to your actual image import
+    tagline: "Hotel booking platform with browsing and checkout",
+    detail:
+      "Full-featured hotel booking app with hotel listings, detail pages, a multi-step booking form, and a confirm & pay flow — built with responsive layouts across phone, tablet, and laptop.",
+    tech: ["Vue.js", "Tailwind", "Laravel", "PostgreSQL"],
+     // swap Smartphone for a relevant icon, e.g. lucide-react's `Hotel`
+    live: "https://frontend-hotel-booking-ten.vercel.app/",
+    github: "",
+  },
 ];
 
 export const timeline = [
@@ -69,11 +81,11 @@ export const timeline = [
       "Faculty of Computer Science. Shipping full-stack coursework projects alongside independent builds — React and Laravel on the web side, C/C++/Python for data-structure and management-system assignments.",
   },
   {
-    period: "Apr 2022 — Jan 2023",
+    period: "March 2024 — june 2024",
     title: "Computer Office",
-    org: "Samdech Hun Sen Phnom Penh Thmey High School × Young Life Cambodia",
+    org: "CITO Computer Center",
     detail:
-      "10-month course covering MS Word, Excel, PowerPoint, Internet & Email.",
+      "Successfully completed a 3-month practical course in Microsoft Office 2021. Gained hands-on experience in Word, Excel, PowerPoint, and Internet applications.",
   },
   {
     period: "2019 — 2024",

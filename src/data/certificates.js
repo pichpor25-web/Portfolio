@@ -2,6 +2,9 @@ import { Code } from "lucide-react";
 import frontend from "../assets/frontend.jpg";
 import backend from "../assets/backend.jpg";
 import iternfrontend from "../assets/iternfrontend.jpg";
+import computeroffice from "../assets/compuoffice.jpg";
+import upper from "../assets/UpperMediate.jpg";
+import pre from "../assets/preIntermediate.jpg";
 
 export const certificates = [
   {
@@ -36,5 +39,38 @@ export const certificates = [
     icon: Code,
     link: "#",
     image: iternfrontend,
+  },
+  {
+    name: "Computer Office Course",
+    issuer: "CITO Computer Center",
+    date: "2024-06-04",
+    detail:
+      "Successfully completed the Computer training course covering Microsoft Office 2021 (Word, Excel, PowerPoint, and Internet). Approved on behalf of the Director of Phnom Penh Municipal Department of Education Youth and Sport.",
+    tech: ["Word", "Excel", "PowerPoint", "Internet"],
+    icon: Code,
+    link: "#",
+    image: computeroffice,
+  },
+  {
+    name: "Upper-Intermediate English Program",
+    issuer: "International Standard School",
+    date: "2025-07-10",
+    detail:
+      "Successfully completed the Upper-Intermediate level Part-time English Program and awarded Grade C.",
+    tech: ["English Communication", "Grammar", "Writing"],
+    icon: Code,
+    link: "#",
+    image: upper, // Replace with your image import variable
+  },
+  {
+    name: "Pre-Intermediate English Program",
+    issuer: "International Standard School",
+    date: "2023-12-27",
+    detail:
+      "Successfully completed the Pre-Intermediate level Part-time English Program and awarded Grade B.",
+    tech: ["English Communication", "Grammar", "Writing"],
+    icon: Code,
+    link: "#",
+    image: pre, // Replace with your image import variable
   },
 ];

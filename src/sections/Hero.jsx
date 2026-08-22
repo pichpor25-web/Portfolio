@@ -10,11 +10,7 @@ export default function Hero() {
   const [loopNum, setLoopNum] = useState(0);
   const [typingSpeed, setTypingSpeed] = useState(100);
 
-  const words = [
-    "Pech Por",
-    "Full-Stack Developer",
-    "Problem Solver"
-  ];
+  const words = ["Pech Por", "Full-Stack Developer", "Problem Solver"];
 
   useEffect(() => {
     const handleTyping = () => {
@@ -42,7 +38,10 @@ export default function Hero() {
   }, [text, isDeleting, loopNum, words, typingSpeed]);
 
   return (
-    <section id="top" className="min-h-screen flex items-center border-b border-slate-800/50 bg-gradient-to-b from-slate-950 to-slate-900/50">
+    <section
+      id="top"
+      className="min-h-screen flex items-center border-b border-slate-800/50 bg-gradient-to-b from-slate-950 to-slate-900/50"
+    >
       <div className="max-w-6xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-16 items-center">
         {/* Left Content */}
         <motion.div
@@ -79,10 +78,9 @@ export default function Hero() {
             transition={{ delay: 0.4 }}
             className="mt-6 text-slate-400 leading-relaxed max-w-lg text-lg"
           >
-            Frontend developer at Etec Center, computer science student at
-            The Royal University of Phnom Penh, and a full-stack builder
-            who's shipped five production-shaped projects across React,
-            Vue, and Laravel.
+            Computer Science student at the Royal University of Phnom Penh and
+            full-stack developer. Passionate about building modern web
+            applications with React, Vue, and Laravel.
           </motion.p>
 
           <motion.div
@@ -93,7 +91,10 @@ export default function Hero() {
           >
             <motion.a
               href="#work"
-              whileHover={{ scale: 1.05, boxShadow: "0 0 30px rgba(251, 191, 36, 0.3)" }}
+              whileHover={{
+                scale: 1.05,
+                boxShadow: "0 0 30px rgba(251, 191, 36, 0.3)",
+              }}
               whileTap={{ scale: 0.95 }}
               className="inline-flex items-center gap-2 text-sm font-medium bg-amber-400 hover:bg-amber-500 text-slate-950 px-6 py-3 rounded-md transition-all"
             >
@@ -114,7 +115,9 @@ export default function Hero() {
               // { label: "Clients", value: "3+" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
-                <p className="text-2xl font-bold text-amber-400">{stat.value}</p>
+                <p className="text-2xl font-bold text-amber-400">
+                  {stat.value}
+                </p>
                 <p className="text-xs text-slate-500 font-mono">{stat.label}</p>
               </div>
             ))}
@@ -130,7 +133,7 @@ export default function Hero() {
         >
           {/* Glow Effect - Bigger */}
           <div className="absolute -inset-4 bg-gradient-to-r from-amber-400/20 via-purple-500/20 to-amber-400/20 rounded-2xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-          
+
           {/* Main Image Container - Bigger */}
           <div className="relative w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 lg:w-[400px] lg:h-[400px] rounded-2xl overflow-hidden border-2 border-slate-800 group-hover:border-amber-400/50 transition-all duration-500 shadow-2xl">
             <img
@@ -138,13 +141,14 @@ export default function Hero() {
               alt="Pech Por - Frontend Developer"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               onError={(e) => {
-                e.target.src = "https://via.placeholder.com/400x400/1e293b/64ffda?text=Pech+Por";
+                e.target.src =
+                  "https://via.placeholder.com/400x400/1e293b/64ffda?text=Pech+Por";
               }}
             />
-            
+
             {/* Overlay Gradient */}
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            
+
             {/* Floating Badge */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -154,7 +158,9 @@ export default function Hero() {
             >
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-                <span className="text-xs text-slate-300 font-mono">Available for work</span>
+                <span className="text-xs text-slate-300 font-mono">
+                  Available for work
+                </span>
               </div>
             </motion.div>
           </div>
