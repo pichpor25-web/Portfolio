@@ -1,5 +1,6 @@
 import { Mail, Phone, MapPin, ArrowUpRight } from "lucide-react";
 import ContactForm from "../components/ContactForm.jsx";
+import Reveal from "../components/Reveal.jsx";
 import { contact } from "../data/projects.js";
 
 export default function Contact() {
@@ -18,18 +19,18 @@ export default function Contact() {
         }}
       />
 
-      <div className="relative max-w-5xl mx-auto px-6 py-20">
+      <Reveal className="relative max-w-6xl mx-auto px-6 py-20 sm:py-24">
         <div className="flex items-center gap-3 mb-3">
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-teal-400" />
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-amber-400" />
           </span>
-          <p className="font-mono text-xs text-teal-400 tracking-widest uppercase">
+          <p className="font-mono text-xs text-amber-400 tracking-widest uppercase">
             Contact — status: open to work
           </p>
         </div>
 
-        <h2 className="font-display text-2xl sm:text-3xl font-semibold text-slate-50 max-w-xl">
+        <h2 className="font-display text-3xl sm:text-4xl font-semibold text-slate-50 max-w-2xl">
           Have a project, an internship, or just want to talk stacks?
         </h2>
 
@@ -44,7 +45,7 @@ export default function Contact() {
             </span>
           </div>
           <div className="font-mono text-sm px-5 py-4 text-slate-400 overflow-x-auto">
-            <span className="text-teal-400">$</span> contact --email{" "}
+            <span className="text-amber-400">$</span> contact --email{" "}
             <span className="text-slate-200">{contact.email}</span> --phone{" "}
             <span className="text-slate-200">"{contact.phone}"</span>
             <span className="cursor-blink text-slate-400"> ▍</span>
@@ -91,7 +92,7 @@ export default function Contact() {
             <ContactForm />
           </div>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

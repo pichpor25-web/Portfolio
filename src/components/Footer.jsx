@@ -1,29 +1,34 @@
-import { FaFacebook, FaTelegram, FaFacebookMessenger, FaTwitter } from "react-icons/fa";
+import {
+  FaFacebook,
+  FaTelegram,
+  FaFacebookMessenger,
+  FaTwitter,
+} from "react-icons/fa";
 import { MdAddIcCall, MdEmail } from "react-icons/md";
 import { contact } from "../data/projects.js";
 
 const footerLinks = ["Home", "About", "Experience", "Resume", "Contact"];
 
 const socialLinks = [
-  { 
-    Icon: FaFacebook, 
-    link: "https://web.facebook.com/?_rdc=1&_rdr#", 
-    label: "Facebook" 
+  {
+    Icon: FaFacebook,
+    link: "https://web.facebook.com/?_rdc=1&_rdr#",
+    label: "Facebook",
   },
-  { 
-    Icon: FaTelegram, 
-    link: "https://t.me/pechpor", 
-    label: "Telegram" 
+  {
+    Icon: FaTelegram,
+    link: "https://t.me/pechpor",
+    label: "Telegram",
   },
-  { 
-    Icon: FaFacebookMessenger, 
-    link: "https://www.messenger.com/t/24242525865351434/", 
-    label: "Messenger" 
+  {
+    Icon: FaFacebookMessenger,
+    link: "https://www.messenger.com/t/24242525865351434/",
+    label: "Messenger",
   },
-  { 
-    Icon: FaTwitter, 
-    link: "https://twitter.com/yourprofile", 
-    label: "Twitter" 
+  {
+    Icon: FaTwitter,
+    link: "https://twitter.com/yourprofile",
+    label: "Twitter",
   },
 ];
 
@@ -38,13 +43,12 @@ export default function Footer() {
   return (
     <footer className="w-full bg-slate-950 border-t border-slate-800/80 text-slate-200 px-4 sm:px-6 md:px-8 lg:px-10 py-8 sm:py-10 md:py-12">
       <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 md:gap-10">
-        
         {/* Stay Connected */}
         <div>
           <h2 className="text-base sm:text-lg md:text-xl font-semibold text-slate-100">
             Stay Connected
           </h2>
-          <div className="w-8 h-1 sm:w-10 sm:h-1 bg-amber-400 my-1.5 sm:my-2 md:my-3 rounded-full" />
+          <div className="w-8 h-px sm:w-10 bg-amber-400 my-2 sm:my-3" />
           <p className="text-slate-400 text-xs sm:text-sm md:text-base leading-relaxed">
             Open to opportunities and collaborations. Feel free to reach out!
           </p>
@@ -55,7 +59,7 @@ export default function Footer() {
           <h2 className="text-base sm:text-lg md:text-xl font-semibold text-slate-100">
             Quick Links
           </h2>
-          <div className="w-8 h-1 sm:w-10 sm:h-1 bg-amber-400 my-1.5 sm:my-2 md:my-3 rounded-full" />
+          <div className="w-8 h-px sm:w-10 bg-amber-400 my-2 sm:my-3" />
           <ul className="space-y-1.5 sm:space-y-2 text-slate-400 text-xs sm:text-sm md:text-base">
             {footerLinks.map((item) => (
               <li key={item}>
@@ -82,7 +86,7 @@ export default function Footer() {
           <h2 className="text-base sm:text-lg md:text-xl font-semibold text-slate-100">
             Contact
           </h2>
-          <div className="w-8 h-1 sm:w-10 sm:h-1 bg-amber-400 my-1.5 sm:my-2 md:my-3 rounded-full" />
+          <div className="w-8 h-px sm:w-10 bg-amber-400 my-2 sm:my-3" />
           <div className="text-slate-400 text-xs sm:text-sm md:text-base space-y-2">
             <p>{contact.location}</p>
             <div className="flex items-center gap-2">
@@ -101,7 +105,7 @@ export default function Footer() {
           <h2 className="text-base sm:text-lg md:text-xl font-semibold text-slate-100">
             Social
           </h2>
-          <div className="w-8 h-1 sm:w-10 sm:h-1 bg-amber-400 my-1.5 sm:my-2 md:my-3 rounded-full" />
+          <div className="w-8 h-px sm:w-10 bg-amber-400 my-2 sm:my-3" />
           <div className="flex gap-2 sm:gap-3 md:gap-4">
             {socialLinks.map((social, i) => (
               <a
@@ -123,8 +127,8 @@ export default function Footer() {
       <div className="border-t border-slate-800/80 mt-6 sm:mt-8 md:mt-10 pt-4 sm:pt-5 text-center text-slate-500 text-xs sm:text-sm">
         <p>
           © {new Date().getFullYear()}{" "}
-          <span className="text-amber-400 font-medium">Pech Por</span>. 
-          Built with React &amp; Tailwind CSS.
+          <span className="text-amber-400 font-medium">Pech Por</span>. Built
+          with React &amp; Tailwind CSS.
         </p>
       </div>
     </footer>

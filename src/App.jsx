@@ -18,6 +18,8 @@
 
 // export default App;
 
+import { useLayoutEffect, useState } from "react";
+import { MotionConfig } from "framer-motion";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import Hero from "./sections/Hero.jsx";
@@ -29,17 +31,45 @@ import Certificates from "./sections/Certificates.jsx";
 import Contact from "./sections/Contact.jsx";
 
 export default function App() {
+  const [theme, setTheme] = useState(() => {
+    try {
+      return window.localStorage.getItem("portfolio-theme") === "light"
+        ? "light"
+        : "dark";
+    } catch {
+      return "dark";
+    }
+  });
+
+  useLayoutEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try {
+      window.localStorage.setItem("portfolio-theme", theme);
+    } catch {
+      // Theme still works for the current page when storage is unavailable.
+    }
+  }, [theme]);
+
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-200 font-sans antialiased">
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Certificates />
-      <Experience />
-      <Contact />
-      <Footer />
-    </div>
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen text-slate-200 font-sans antialiased">
+        <Navbar
+          theme={theme}
+          onToggleTheme={() =>
+            setTheme((currentTheme) =>
+              currentTheme === "dark" ? "light" : "dark",
+            )
+          }
+        />
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Certificates />
+        <Experience />
+        <Contact />
+        <Footer />
+      </div>
+    </MotionConfig>
   );
 }

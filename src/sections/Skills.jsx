@@ -1,4 +1,5 @@
 import { stack } from "../data/projects.js";
+import Reveal from "../components/Reveal.jsx";
 
 export default function Skills() {
   const groups = Object.entries(stack);
@@ -6,19 +7,19 @@ export default function Skills() {
 
   return (
     <section className="relative border-t border-slate-800/80 overflow-hidden">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(45,212,191,0.06),_transparent_60%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(245,158,11,0.06),transparent_60%)]" />
 
-      <div className="relative max-w-5xl mx-auto px-6 py-20 sm:py-28">
+      <Reveal className="relative max-w-6xl mx-auto px-6 py-20 sm:py-28">
         {/* header */}
         <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
           <div>
             <div className="flex items-center gap-3 mb-3">
-              <span className="h-px w-8 bg-teal-400/60" />
-              <p className="font-mono text-xs text-teal-400 tracking-widest uppercase">
+              <span className="h-px w-8 bg-amber-400/60" />
+              <p className="font-mono text-xs text-amber-400 tracking-widest uppercase">
                 Stack
               </p>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-semibold text-slate-100">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-slate-100">
               Tools &amp; technologies I work with
             </h2>
           </div>
@@ -76,7 +77,7 @@ export default function Skills() {
             </tbody>
           </table>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

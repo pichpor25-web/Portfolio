@@ -2,7 +2,16 @@ import { useState } from "react";
 import { ArrowUpRight, Award, X } from "lucide-react";
 
 export default function CertificateCard({ certificate }) {
-  const { name, issuer, date, detail, tech, icon: Icon, image, link } = certificate;
+  const {
+    name,
+    issuer,
+    date,
+    detail,
+    tech,
+    icon: Icon,
+    image,
+    link,
+  } = certificate;
   const [open, setOpen] = useState(false);
   const href = link || undefined;
 
@@ -50,7 +59,10 @@ export default function CertificateCard({ certificate }) {
               <Award size={18} />
             </div>
             {href && (
-              <Wrapper {...wrapperProps} className="text-slate-600 hover:text-amber-500 transition-colors">
+              <Wrapper
+                {...wrapperProps}
+                className="text-slate-600 hover:text-amber-500 transition-colors"
+              >
                 <ArrowUpRight size={18} />
               </Wrapper>
             )}
@@ -59,9 +71,11 @@ export default function CertificateCard({ certificate }) {
           <h3 className="font-display text-lg font-semibold text-slate-50 mt-4">
             {name}
           </h3>
-          <p className="text-sm text-teal-400 mt-1">{issuer}</p>
+          <p className="text-sm text-amber-300 mt-1">{issuer}</p>
           <p className="text-sm text-slate-500 mt-1">{date}</p>
-          <p className="text-sm text-slate-400 mt-3 leading-relaxed">{detail}</p>
+          <p className="text-sm text-slate-400 mt-3 leading-relaxed">
+            {detail}
+          </p>
 
           <div className="flex flex-wrap gap-1.5 mt-5">
             {tech.map((t) => (

@@ -1,7 +1,16 @@
 import { ArrowUpRight } from "lucide-react";
 
 export default function ProjectCard({ project }) {
-  const { name, tagline, detail, tech, icon: Icon, image, live, github } = project;
+  const {
+    name,
+    tagline,
+    detail,
+    tech,
+    icon: Icon,
+    image,
+    live,
+    github,
+  } = project;
   const href = live || github || undefined;
 
   const Wrapper = href ? "a" : "div";
@@ -46,7 +55,7 @@ export default function ProjectCard({ project }) {
         <h3 className="font-display text-base font-semibold text-slate-50">
           {name}
         </h3>
-        <p className="text-xs text-teal-400 mt-0.5">{tagline}</p>
+        <p className="text-xs text-amber-300 mt-0.5">{tagline}</p>
         <p className="text-sm text-slate-400 mt-2.5 leading-relaxed">
           {detail}
         </p>
